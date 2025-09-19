@@ -1,0 +1,28 @@
+[package]
+name = "pinocchio_auction"
+version = "0.1.0"
+edition = "2021"
+description = "A high-performance auction program built with Pinocchio"
+authors = ["Samuel Justin Ifiezibe sammyjayisthename@gmail.com"]
+license = "MIT"
+repository = "https://github.com/thetruesammyjay/pinocchio_auction"
+
+[lib]
+crate-type = ["cdylib"]
+
+[features]
+default = []
+bpf-entrypoint = []
+
+[dependencies]
+pinocchio = "0.6.0"
+
+[dev-dependencies]
+mollusk-svm = "0.0.15"
+mollusk-svm-bencher = "0.0.15"
+solana-sdk = "2.2.13"
+solana-program = "2.2.13"
+
+[[bench]]
+name = "auction_bench"
+harness = false
